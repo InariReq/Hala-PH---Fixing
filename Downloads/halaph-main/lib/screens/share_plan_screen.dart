@@ -25,7 +25,7 @@ class SharePlanScreen extends StatelessWidget {
               },
               icon: Icon(Icons.share),
               label: Text('Share Link'),
-              style: ElevatedButton.styleFrom(primary: Colors.blue),
+              style: ElevatedButton.styleFrom(backgroundColor: Colors.blue),
             ),
           ],
         ),

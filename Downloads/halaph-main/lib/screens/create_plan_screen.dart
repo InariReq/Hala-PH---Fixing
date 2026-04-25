@@ -364,7 +364,8 @@ class _CreatePlanScreenState extends State<CreatePlanScreen> {
       );
 
       if (mounted) {
-        context.go('/plan-details?planId=${savedPlan.id}');
+        // Also offer a shareable link after saving
+        context.push('/share-plan?planId=${savedPlan.id}');
       }
     } catch (e) {
       if (mounted) {
