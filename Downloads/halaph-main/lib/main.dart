@@ -18,6 +18,7 @@ import 'screens/my_plans_screen.dart';
 import 'screens/profile_screen.dart';
 
 import 'screens/map_screen.dart';
+import 'screens/db_inspector_screen.dart';
 import 'screens/accounts_screen.dart';
 import 'screens/share_plan_screen.dart';
 
@@ -71,6 +72,11 @@ final GoRouter _router = GoRouter(
 
       builder: (context, state) => const MapScreen(),
 
+    ),
+
+    GoRoute(
+      path: '/db-inspector',
+      builder: (context, state) => const DbInspectorScreen(),
     ),
 
     GoRoute(
